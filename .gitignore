@@ -1,0 +1,50 @@
+# Local lab artifacts
+/claude-output.md
+/Activate-EmployeeManagerApp.ps1
+
+# Visual Studio and build output
+.vs/
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+
+# Temporary files and logs
+[Tt]emp/
+[Tt]mp/
+[Ll]ogs/
+*.tmp
+*.temp
+*.log
+*.log.*
+*.swp
+*~
+
+# Local databases and backups
+*.mdf
+*.ndf
+*.ldf
+*.bak
+*.trn
+*.bacpac
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+
+# Local settings, credentials, and private keys
+.env
+.env.*
+!.env.example
+appsettings.Local.json
+appsettings.*.Local.json
+appsettings.Secrets.json
+secrets.json
+credentials.json
+NuGet.Config.local
+*.pfx
+*.p12
+*.pem
+*.key
